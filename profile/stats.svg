@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Armaghan Shakir&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 24, Total Commits  : 1289, Total PRs: 166, Merged PRs Percentage: 90.36, Total PRs Reviewed: 159, Total Issues: 129, Contributed to (last year): 15</desc>
+        <desc id="descId">Total Stars Earned: 24, Total Commits  : 1286, Total PRs: 166, Merged PRs Percentage: 90.36, Total PRs Reviewed: 168, Total Issues: 130, Contributed to (last year): 15</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 82.11001873413501;
+        stroke-dashoffset: 82.12968303577276;
       }
     }
   
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="reviews"
-      >159</text>
+      >168</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >129</text>
+      >130</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
