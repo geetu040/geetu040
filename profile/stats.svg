@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Armaghan Shakir&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 24, Total Commits  : 1286, Total PRs: 166, Merged PRs Percentage: 90.36, Total PRs Reviewed: 168, Total Issues: 130, Contributed to (last year): 15</desc>
+        <desc id="descId">Total Stars Earned: 24, Total Commits  : 1274, Total PRs: 168, Merged PRs Percentage: 90.48, Total PRs Reviewed: 178, Total Issues: 131, Contributed to (last year): 15</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 82.12968303577276;
+        stroke-dashoffset: 82.0855343689117;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >166</text>
+      >168</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >90.36 %</text>
+      >90.48 %</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="reviews"
-      >168</text>
+      >178</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >130</text>
+      >131</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
